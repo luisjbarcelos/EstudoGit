@@ -1,0 +1,1 @@
+Esse é o Readme, pra teste de um projeto e pra estudar git
